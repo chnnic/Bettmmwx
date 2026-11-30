@@ -1,6 +1,6 @@
 /*
  * MiaoMiaoWuX - PaperMint
- * Version: v2026.11.30-03
+ * Version: v2026.11.30-04
  * Updated: 2026-11-30
  */
 
@@ -11,6 +11,7 @@
   --paper-server-mode-pointer-events: none;
   --paper-content-max-width: 1600px;
   --paper-wide-content-max-width: max(var(--paper-content-max-width), min(85vw, 150rem));
+  --paper-nodes-content-max-width: 2000px;
   --paper-content-gutter: 24px;
   --paper-mobile-motion-duration: 0s;
   --paper-mobile-card-shadow: calc(3px * var(--paper-effect-scale)) calc(3px * var(--paper-effect-scale)) 0 var(--paper-ink);
@@ -67,7 +68,7 @@
 
 #root main.container,#root .container-wide,#root main.max-w-\[1600px\],#root :is(.min-h-svh,.min-h-dvh).bg-background>div.container.mx-auto{width:min(100%,var(--paper-content-max-width))!important;max-width:var(--paper-content-max-width)!important;margin-inline:auto}
 @media(min-width:640px){#root main.container,#root .container-wide,#root main.max-w-\[1600px\],#root :is(.min-h-svh,.min-h-dvh).bg-background>div.container.mx-auto{padding-inline:var(--paper-content-gutter)!important}}
-@media(min-width:80rem){#root .container-wide{--paper-content-max-width:var(--paper-wide-content-max-width)}}
+@media(min-width:80rem){#root main.container-wide.min-h-0,#root main.container-wide:has(>[data-slot=card]){--paper-content-max-width:var(--paper-wide-content-max-width)}#root main.container-wide:has(>.space-y-4:first-child){--paper-content-max-width:min(var(--paper-wide-content-max-width),var(--paper-nodes-content-max-width))}}
 :root.theme-premium body:before{display:var(--paper-premium-watermark-display, none)!important}
 ::-webkit-scrollbar{width:10px;height:10px}
 [data-slot=card]{overflow:hidden}
