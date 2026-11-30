@@ -1,6 +1,6 @@
 /*
  * MiaoMiaoWuX - PaperMint
- * Version: v2026.11.30-02
+ * Version: v2026.11.30-03
  * Updated: 2026-11-30
  */
 
@@ -10,7 +10,7 @@
   --paper-mobile-canvas-pan-strip: none;
   --paper-server-mode-pointer-events: none;
   --paper-content-max-width: 1600px;
-  --paper-wide-content-max-width: min(85vw, 150rem);
+  --paper-wide-content-max-width: max(var(--paper-content-max-width), min(85vw, 150rem));
   --paper-content-gutter: 24px;
   --paper-mobile-motion-duration: 0s;
   --paper-mobile-card-shadow: calc(3px * var(--paper-effect-scale)) calc(3px * var(--paper-effect-scale)) 0 var(--paper-ink);

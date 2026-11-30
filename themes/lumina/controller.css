@@ -1,6 +1,6 @@
 /*
  * MiaoMiaoWuX - Lumina Platinum Gold
- * Version: v2026.11.30-02
+ * Version: v2026.11.30-03
  * Updated: 2026-11-30
  */
 
@@ -10,7 +10,7 @@
   --lumina-server-mode-pointer-events: none;
   --lumina-wallpaper: url("https://raw.githubusercontent.com/chnnic/Bettmmwx/90225bdb65067c9ee771c5457b786092132ba49d/themes/lumina/assets/wallpaper.jpg");
   --lumina-content-max-width: 1600px;
-  --lumina-wide-content-max-width: min(85vw, 150rem);
+  --lumina-wide-content-max-width: max(var(--lumina-content-max-width), min(85vw, 150rem));
   --lumina-content-gutter: 24px;
   --lumina-mobile-card-shadow: 0 1px 3px rgb(0 0 0 / 12%);
   --lumina-background-attachment: fixed;
