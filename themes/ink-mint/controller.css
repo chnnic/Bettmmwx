@@ -1,7 +1,7 @@
 /*
  * MiaoMiaoWuX - Ink Mint
- * Version: v2026.11.28-01
- * Updated: 2026-11-28
+ * Version: v2026.11.30-01
+ * Updated: 2026-11-30
  */
 
 :root {
@@ -137,6 +137,7 @@ tr[data-slot=table-row][class*="bg-primary/15"]{--tw-ring-color:color-mix(in okl
 .mt-4.space-y-2>.rounded-lg.border.p-3.text-sm>.flex-wrap>.flex.items-center.gap-2,main.max-w-6xl .flex-wrap.items-center.gap-2>.flex.gap-1,.flex-wrap.items-baseline.gap-2>.ml-auto.flex.gap-2{flex-wrap:wrap}
 #root th.w-2\/5{width:34%;&~th.text-right{width:1%;padding-left:12px}}
 #root td.max-w-0.py-2:not(.truncate)~td.text-right{padding-left:12px}
+#root main.container>.grid.gap-6>.space-y-6{min-width:0}.flex.flex-wrap.justify-between.border-dashed>p.flex-1{flex-basis:12rem}
 :where(:root:not(.theme-glass,.theme-meow,.theme-sweet,.theme-mono)){
 &:root #root :is(.bg-muted,.bg-muted\/40)>button.bg-background.shadow-sm{color:var(--accent-foreground);background:var(--card);box-shadow:0 0 0 1px var(--border),0 1px 3px #0000001a}&:root.dark #root :is(.bg-muted,.bg-muted\/40)>button.bg-background.shadow-sm{background:var(--background)}
 &:root:root{color-scheme:light;--background:var(--ink-light-page)!important;--foreground:var(--ink-light-ink)!important;--card:var(--ink-light-surface)!important;--card-foreground:var(--foreground)!important;--popover:var(--card)!important;--popover-foreground:var(--foreground)!important;--primary:var(--ink-light-accent)!important;--primary-foreground:#11151b!important;--ink-accent-text:var(--ink-light-accent-text);--secondary:#eeece6!important;--secondary-foreground:#485361!important;--muted:#eeece6!important;--muted-foreground:#5f6b78!important;--accent:#e2f7ec!important;--accent-foreground:#0b6e48!important;--destructive:#c2413b!important;--destructive-foreground:#fffafa!important;--border:#dddcd5!important;--input:#cfcdc4!important;--ring:#0b6e48!important;--sidebar:#eeece6!important;--sidebar-foreground:var(--foreground)!important;--sidebar-primary:var(--primary)!important;--sidebar-primary-foreground:var(--primary-foreground)!important;--sidebar-accent:#e2f7ec!important;--sidebar-accent-foreground:#0b6e48!important;--sidebar-border:var(--border)!important;--sidebar-ring:var(--ring)!important;--chart-1:var(--ink-light-accent)!important;--fwd-ok:var(--ink-light-accent)!important;--fwd-warn:var(--ink-warn)!important;--ink-icon:var(--ink-light-icon);--chart-2:#4f7cac!important;--chart-3:#8b6fb0!important;--chart-4:#c9a03a!important;--chart-5:#3f9fb3!important;--radius:var(--ink-control-radius)!important;--font-sans:"Twemoji Country Flags",var(--ink-body-font)!important;--font-mono:"Twemoji Country Flags",var(--ink-mono-font)!important;--ink-card-shadow:0 1px 2px rgb(17 21 27 / 5%);--ink-overlay-shadow:0 16px 44px -16px rgb(17 21 27 / 30%)}
