@@ -1,6 +1,6 @@
 /*
  * MiaoMiaoWuX - Lumina Platinum Gold
- * Version: v2026.11.30-01
+ * Version: v2026.11.30-02
  * Updated: 2026-11-30
  */
 
@@ -10,6 +10,7 @@
   --lumina-server-mode-pointer-events: none;
   --lumina-wallpaper: url("https://raw.githubusercontent.com/chnnic/Bettmmwx/90225bdb65067c9ee771c5457b786092132ba49d/themes/lumina/assets/wallpaper.jpg");
   --lumina-content-max-width: 1600px;
+  --lumina-wide-content-max-width: min(85vw, 150rem);
   --lumina-content-gutter: 24px;
   --lumina-mobile-card-shadow: 0 1px 3px rgb(0 0 0 / 12%);
   --lumina-background-attachment: fixed;
@@ -20,6 +21,7 @@
 :root{--lc3:calc(100dvh - 16px - env(safe-area-inset-top) - env(safe-area-inset-bottom));--lc4:clamp(16rem,45dvh,30rem)}
 #root main.container,#root .container-wide,#root main.max-w-\[1600px\],#root :is(.min-h-svh,.min-h-dvh).bg-background>div.container.mx-auto{width:min(100%,var(--lumina-content-max-width))!important;max-width:var(--lumina-content-max-width)!important}
 @media(min-width:640px){#root main.container,#root .container-wide,#root main.max-w-\[1600px\],#root :is(.min-h-svh,.min-h-dvh).bg-background>div.container.mx-auto{padding-inline:var(--lumina-content-gutter)!important}}
+@media(min-width:80rem){#root .container-wide{--lumina-content-max-width:var(--lumina-wide-content-max-width)}}
 html,body{min-height:100%;overscroll-behavior:auto}
 @media(min-width:1181px){:root.theme-premium body:before{display:var(--lumina-premium-watermark-display,none)!important}}
 .accent-svg-icon[aria-label="chain proxy"],.accent-svg-icon[aria-label="resolve IP"]{display:inline-block!important;flex:0 0 1rem;width:1rem;height:1rem;vertical-align:-.125rem}
