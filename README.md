@@ -11,12 +11,14 @@ MiaoMiaoWuX 的独立主题集合。每个主题单独提供主控 CSS、TG Bot 
 | Claude Paper 陶纸 | [controller.css](themes/claude-paper/controller.css) · v2026.12.01-01 | [tgbot.css](themes/claude-paper/tgbot.css) · v2026.11.01-02 | [安装与配置](themes/claude-paper/README.md) |
 | Ink Mint 墨薄荷 | [controller.css](themes/ink-mint/controller.css) · v2026.12.01-01 | [tgbot.css](themes/ink-mint/tgbot.css) · v2026.11.01-02 | [安装与配置](themes/ink-mint/README.md) |
 | Classic 2000 | [controller.css](themes/classic-2000/controller.css) · v2026.12.03-01 | 暂无 | [安装与配置](themes/classic-2000/README.md) |
+| Fluent 11 | [controller.css](themes/fluent-11/controller.css) · v2026.12.03-02 | 暂无 | [安装与配置](themes/fluent-11/README.md) |
 
 - **Lumina**：暖金强调色，可选壁纸。
 - **PaperMint**：圆角、描边、偏移硬阴影和粉彩辅助色。
 - **Claude Paper 陶纸**：受 Claude 界面启发的非官方暖纸色主题，陶土橙与衬线标题。
 - **Ink Mint 墨薄荷**：暖纸白 / 蓝墨黑底色、薄荷绿强调，正文与标题以 OPlusSans3 为主，数据用等宽字体。
 - **Classic 2000**：Windows 2000 经典外观，灰色面板、立体按钮、蓝色渐变标题栏、带箭头的滚动条。主控自带的“社区主题”按钮里暂时没有它，用“从链接更新”或手动粘贴安装。
+- **Fluent 11**：Windows 11 外观，浅灰底白卡片、8px 圆角、蓝色强调色、一边压线的按钮与输入框。同样不在“社区主题”按钮里，用“从链接更新”或手动粘贴安装。
 
 各主题均支持浅色与深色，逐版更新记录见 [CHANGELOG.md](CHANGELOG.md)。
 
@@ -71,6 +73,14 @@ MiaoMiaoWuX 的独立主题集合。每个主题单独提供主控 CSS、TG Bot 
 | ![Classic 2000 首页浅色](themes/classic-2000/screenshots/home-light.jpg) | ![Classic 2000 用户管理深色](themes/classic-2000/screenshots/users-dark.jpg) |
 
 ![Classic 2000 弹窗、菜单与控件](themes/classic-2000/screenshots/dialog-light.jpg)
+
+### Fluent 11
+
+| 桌面 · 首页（浅色） | 桌面 · 用户管理（深色） |
+| --- | --- |
+| ![Fluent 11 首页浅色](themes/fluent-11/screenshots/home-light.jpg) | ![Fluent 11 用户管理深色](themes/fluent-11/screenshots/users-dark.jpg) |
+
+![Fluent 11 弹窗、菜单与控件](themes/fluent-11/screenshots/dialog-light.jpg)
 
 ## 当前版本要点
 
