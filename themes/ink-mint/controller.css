@@ -1,6 +1,6 @@
 /*
  * MiaoMiaoWuX - Ink Mint
- * Version: v2026.12.05-01
+ * Version: v2026.12.05-02
  * Updated: 2026-12-05
  */
 
@@ -251,4 +251,5 @@ html&{scrollbar-width:thin;scrollbar-color:var(--input) var(--background)}
 :where(:root.theme-mono.dark[data-mono-accent]) .text-primary{color:oklch(from var(--mono-accent) max(l,.66) c h)}
 :root.dark:not(.theme-glass,.theme-meow,.theme-sweet) #root span.max-w-\[42\%\].rounded-full{filter:brightness(1.5)}
 :root:not(.dark,.theme-glass,.theme-meow,.theme-sweet) #root .recharts-treemap-depth-2 text,:root.dark:not(.theme-glass,.theme-meow,.theme-sweet) #root .recharts-treemap-depth-2 rect:is([fill-opacity="1"],[fill-opacity^="0.8"],[fill-opacity^="0.7"])+text{fill:#000;stroke:#ffffff47}
+:root.dark:not(.theme-glass,.theme-meow,.theme-sweet){--color-orange-950:#4a180a;--color-red-950:#4f1210;--color-red-900:#871d1e}
 *,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.animate-spin{animation:spin 1s linear infinite!important}.sonner-loading-bar{animation:sonner-spin 1.2s linear infinite!important}.mmw-ip-marquee{animation:mmw-ip-marquee var(--mmw-marquee-dur,8s) ease-in-out infinite!important}

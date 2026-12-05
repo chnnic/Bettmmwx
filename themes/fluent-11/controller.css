@@ -1,6 +1,6 @@
 /*
  * MiaoMiaoWuX - Fluent 11
- * Version: v2026.12.05-01
+ * Version: v2026.12.05-02
  * Updated: 2026-12-05
  */
 
@@ -254,5 +254,5 @@ html&{scrollbar-width:thin;scrollbar-color:var(--w11-strong) #0000}
 :where(:root.theme-mono.dark[data-mono-accent]) .text-primary{color:oklch(from var(--mono-accent) max(l,.66) c h)}
 :root.dark:not(.theme-glass,.theme-meow,.theme-sweet) #root span.max-w-\[42\%\].rounded-full{filter:brightness(1.5)}
 :root:not(.dark,.theme-glass,.theme-meow,.theme-sweet) #root .recharts-treemap-depth-2 text,:root.dark:not(.theme-glass,.theme-meow,.theme-sweet) #root .recharts-treemap-depth-2 rect:is([fill-opacity="1"],[fill-opacity^="0.8"],[fill-opacity^="0.7"])+text{fill:#000;stroke:#ffffff47}
-:root.dark:not(.theme-glass,.theme-meow,.theme-sweet){--color-gray-800:oklch(.345 .012 257);--color-slate-800:oklch(.345 .012 257);--color-green-950:oklch(.345 .06 153);--color-emerald-950:oklch(.345 .05 172);--color-amber-950:oklch(.35 .07 46);--color-orange-950:oklch(.345 .075 36);--color-yellow-950:oklch(.35 .06 54);--color-blue-950:oklch(.335 .08 268);--color-sky-950:oklch(.345 .06 243);--color-purple-950:oklch(.345 .12 303);--color-red-950:oklch(.335 .09 26)}
+:root.dark:not(.theme-glass,.theme-meow,.theme-sweet){--color-gray-800:oklch(.345 .012 257);--color-slate-800:oklch(.345 .012 257);--color-green-950:oklch(.345 .06 153);--color-emerald-950:oklch(.345 .05 172);--color-amber-950:oklch(.35 .07 46);--color-orange-950:oklch(.345 .075 36);--color-yellow-950:oklch(.35 .06 54);--color-blue-950:oklch(.335 .08 268);--color-sky-950:oklch(.345 .06 243);--color-purple-950:oklch(.345 .12 303);--color-red-950:oklch(.335 .09 26);--color-red-900:#8d2423;--color-violet-950:#3d227a;--color-violet-900:#5a2baa;--color-neutral-500:#888888;--color-slate-500:#7689a3}:root.theme-mono:not(.dark){--color-amber-100:#fbf0c3;--color-gray-100:#f0f1f3;--color-green-100:#d8f9e3}
 *,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.animate-spin{animation:spin 1s linear infinite!important}.sonner-loading-bar{animation:sonner-spin 1.2s linear infinite!important}.mmw-ip-marquee{animation:mmw-ip-marquee var(--mmw-marquee-dur,8s) ease-in-out infinite!important}
