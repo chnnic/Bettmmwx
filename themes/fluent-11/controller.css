@@ -1,7 +1,7 @@
 /*
  * MiaoMiaoWuX - Fluent 11
- * Version: v2026.12.03-02
- * Updated: 2026-12-03
+ * Version: v2026.12.05-01
+ * Updated: 2026-12-05
  */
 
 :root {
@@ -118,7 +118,7 @@ tr[data-slot=table-row][class*="bg-primary/15"]{--tw-ring-color:color-mix(in okl
 :root.theme-meow :is(.app-topbar-inner,aside.app-blur-shell){-webkit-backdrop-filter:none;backdrop-filter:none}
 .fixed.inset-x-0.bottom-0>.flex.overflow-x-auto:has(>button.w-16.shrink-0){display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;overflow-x:visible}.fixed.inset-x-0.bottom-0>.flex.overflow-x-auto>button.w-16.shrink-0{width:auto;min-width:0}
 .flex-col.gap-2>.flex.items-baseline.justify-between>b.text-lg{flex-shrink:0;max-width:100%}
-:root:not(.dark) #root :is(.text-amber-500,.text-amber-400):is(svg,svg *),:root:not(.dark) #root :is(.text-amber-500,.text-amber-400) svg{color:#b45309}:root:not(.dark) #root :is(button,a).text-red-600{color:#c10007}:root.dark #root :is(button,a).text-red-600:not([class*="dark:text-"]){color:#f87171}
+:root:not(.dark) #root :is(.text-amber-500,.text-amber-400):is(svg,svg *),:root:not(.dark) #root :is(.text-amber-500,.text-amber-400) svg{color:#b45309}:root:not(.dark) #root :is(button,a).text-red-600{color:#c10007}:root.dark #root :is(button,a).text-red-600:not([class*="dark:text-"]),:root.dark .text-red-600:not([class*="dark:text-"]){color:#f87171}
 :root.dark #root .text-blue-600:not([class*="dark:text-"]){color:#60a5fa}
 [data-slot=dialog-content].inset-0.w-screen{border-radius:0!important;border-width:0!important;box-shadow:none!important}
 [data-slot=dialog-content].inset-0.w-screen .flex.flex-col.space-y-2>.flex.flex-wrap.gap-1:has(>button:nth-child(13)){max-height:9.5rem;overflow-y:auto;overscroll-behavior:contain}
@@ -220,7 +220,6 @@ html&{scrollbar-width:thin;scrollbar-color:var(--w11-strong) #0000}
 @media(prefers-contrast:more){&:root:root{--border:var(--muted-foreground)!important;--input:var(--foreground)!important}}
 @media(max-width:1023px){& main .react-flow__renderer:after{content:"\6309\4f4f\6b64\680f\62d6\52a8\753b\5e03";display:var(--w11-mobile-canvas-pan-strip,flex);letter-spacing:.2em;color:var(--muted-foreground);background:color-mix(in srgb,var(--muted) 82%,transparent);border-top:1px dashed var(--border)}& main .react-flow{--xy-controls-button-background-color:var(--card);--xy-controls-button-background-color-hover:var(--accent);--xy-controls-button-color:var(--foreground);--xy-controls-button-border-color:var(--border)}}#root [data-slot=badge].bg-green-500{background:#2f7d4f}&:root:not(.dark) #root :is(.text-green-600,.text-emerald-600){color:#22703f}&:root:not(.dark) #root .text-amber-600{color:#985008}&:root:not(.dark) #root .text-cyan-600{color:#0b6577}
 &.dark :is(.text-gray-500,.text-gray-600,.text-gray-700){color:var(--muted-foreground)}
-&.dark .text-red-600{color:var(--destructive)}
 &:root body #root :is([data-slot=button],.pixel-button).bg-primary:is([data-active=true],[title$=\89c6\56fe],:not(:has(svg),:last-child):where(:nth-last-child(n+3),:not(:first-child))){color:var(--primary-foreground)!important;border-color:var(--primary)!important;background:var(--primary)!important}
 &:root body .rainbow-flow-bar{background:color-mix(in srgb,var(--primary) 14%,transparent)!important}&:root body .rainbow-flow-bar:before{background-image:repeating-linear-gradient(-45deg,color-mix(in srgb,var(--primary) 70%,transparent) 0 4px,transparent 4px 8px)!important}
 &:root body :is(input:is([data-slot],:not(.outline-none)):not([data-slot=command-input],.border-0):not([type=checkbox],[type=radio]),textarea,[data-slot=select-trigger]):focus-visible,&:root body label.border-input:has(>input:not([data-slot]).outline-none:focus-visible),&:root body label.border:has(>[data-slot=input].border-0:focus-visible){outline:none!important;border-bottom-color:var(--primary)!important;box-shadow:inset 0 -1px var(--primary)!important}
