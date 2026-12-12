@@ -1,7 +1,7 @@
 /*
  * MiaoMiaoWuX - Lumina Platinum Gold
- * Version: v2026.12.11-01
- * Updated: 2026-12-11
+ * Version: v2026.12.12-01
+ * Updated: 2026-12-12
  */
 
 :root {
@@ -103,8 +103,9 @@ html,body{min-height:100%;overscroll-behavior:auto}
 :root.theme-meow.dark{--meow-bg:#242320;--meow-card:#2d2c28;--meow-card2:#35342f;--meow-hero:#49372e;--meow-line:#48463e;--meow-bar:#2d2c28eb;--input:#615b50;--fwd-nodata:#48463e;--ledger-other:#5a5750}
 :root.theme-meow.dark :is(.pixel-card,[data-slot=card]){border:1px solid var(--meow-line);box-shadow:0 1px 3px #0000001f}
 :root.theme-meow.dark :is([data-slot=input],[data-slot=textarea],[data-slot=select-trigger],[data-slot=tabs-list]){border:1px solid var(--meow-line)}
-:root.theme-meow .pixel-card{:is(.bg-card,[data-slot=card]){background:var(--meow-card2);border:1px solid var(--meow-line)}:is(.bg-card,[data-slot=card]) .pixel-button[class*="bg-background/75"]{background:var(--meow-card)}}
-:root.theme-glass .pixel-card :is(.bg-card,[data-slot=card]){border:1px solid var(--border)}
+:root.theme-meow .pixel-card{:is(.bg-card,[data-slot=card]){background:var(--meow-card2)}:is(.bg-card,[data-slot=card]):not(td,th){border:1px solid var(--meow-line)}:is(.bg-card,[data-slot=card]) .pixel-button[class*="bg-background/75"]{background:var(--meow-card)}}
+:root.theme-glass .pixel-card :is(.bg-card,[data-slot=card]):not(td,th){border:1px solid var(--border)}
+:root.dark:not(.theme-glass,.theme-meow,.theme-sweet) .max-w-\[42\%\].rounded-full{&[style*="124, 58, 237"]{color:#a78bfa!important}&[style*="220, 38, 38"]{color:#f87171!important}&[style*="5, 150, 105"]{color:#34d399!important}&[style*="37, 99, 235"]{color:#60a5fa!important}&[style*="234, 88, 12"]{color:#fb923c!important}&[style*="15, 118, 110"]{color:#2dd4bf!important}}
 :root:not(.theme-glass) tr[data-slot=table-row][class*="bg-primary/15"]{background-color:color-mix(in oklab,var(--primary) 7%,transparent)!important}
 :root:not(.theme-glass) tr[data-slot=table-row][class*="bg-primary/15"]:hover{background-color:color-mix(in oklab,var(--primary) 10%,transparent)!important}
 tr[data-slot=table-row][class*="bg-primary/15"]{--tw-ring-color:color-mix(in oklab,var(--primary) 30%,transparent);--tw-ring-shadow:var(--tw-ring-inset,) 0 0 0 1px var(--tw-ring-color)}
@@ -233,7 +234,7 @@ html&,& body,& body *{-webkit-backdrop-filter:none!important;backdrop-filter:non
 .border-\[\#B4541F\]{border-color:var(--primary)}.bg-\[\#B4541F\]{background-color:var(--primary);color:#171107}.bg-\[\#B4541F\]\/15{background-color:color-mix(in srgb,var(--primary) 15%,#0000)}.text-\[\#B4541F\]{color:color-mix(in srgb,var(--primary) 50%,var(--foreground))}
 &:root:not(.theme-flat,.theme-anime,.theme-premium){--radius-sm:calc(.625rem - 4px);--radius-md:calc(.625rem - 2px);--radius-lg:.625rem;--radius-xl:calc(.625rem + 4px)}&:root:not(.theme-flat,.theme-anime,.theme-premium) .rounded-sm{border-radius:var(--radius-sm)}&:root:not(.theme-flat,.theme-anime,.theme-premium) .rounded-md{border-radius:var(--radius-md)}&:root:not(.theme-flat,.theme-anime,.theme-premium) .rounded-lg{border-radius:var(--radius-lg)}&:root:not(.theme-flat,.theme-anime,.theme-premium) .rounded-xl{border-radius:var(--radius-xl)}&:root:not(.theme-flat,.theme-anime,.theme-premium) .rounded-t{border-radius:var(--radius-lg) var(--radius-lg) 0 0}&:root:not(.theme-flat,.theme-anime,.theme-premium) .rounded-b{border-radius:0 0 var(--radius-lg) var(--radius-lg)}
 &:root body [data-slot=input].border-0{border:0!important;background:transparent!important;box-shadow:none!important;min-height:0!important}
-:is(.pixel-card,[data-slot=card]) :is(.bg-card,[data-slot=card]){border:1px solid var(--border)}&.dark :is(.pixel-card,[data-slot=card]) :is(.bg-card,[data-slot=card]){background:var(--background)}
+:is(.pixel-card,[data-slot=card]) :is(.bg-card,[data-slot=card]):not(td,th){border:1px solid var(--border)}&.dark :is(.pixel-card,[data-slot=card]) :is(.bg-card,[data-slot=card]):not(td,th),&.dark :is(.pixel-card,[data-slot=card]) .bg-card :is(td,th).bg-card{background:var(--background)}
 .um-avatar{border-color:var(--border)}
 &:root body [data-slot=sheet-content].inset-x-0{border-inline-width:0!important}
 #root [stroke="#2563eb"]{stroke:var(--chart-1)}#root [fill="#2563eb"]{fill:var(--chart-1)}#root [stroke="#16a34a"]{stroke:var(--chart-2)}#root [fill="#16a34a"]{fill:var(--chart-2)}

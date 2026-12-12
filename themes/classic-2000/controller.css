@@ -1,7 +1,7 @@
 /*
  * MiaoMiaoWuX - Classic 2000
- * Version: v2026.12.11-01
- * Updated: 2026-12-11
+ * Version: v2026.12.12-01
+ * Updated: 2026-12-12
  */
 
 :root {
@@ -104,8 +104,9 @@ body [data-slot=card].max-w-sm:has(#username):has(#password){max-width:27rem}
 :root.theme-meow.dark{--meow-bg:#242320;--meow-card:#2d2c28;--meow-card2:#35342f;--meow-hero:#49372e;--meow-line:#48463e;--meow-bar:#2d2c28eb;--input:#615b50;--fwd-nodata:#48463e;--ledger-other:#5a5750}
 :root.theme-meow.dark :is(.pixel-card,[data-slot=card]){border:1px solid var(--meow-line);box-shadow:0 1px 3px #0000001f}
 :root.theme-meow.dark :is([data-slot=input],[data-slot=textarea],[data-slot=select-trigger],[data-slot=tabs-list]){border:1px solid var(--meow-line)}
-:root.theme-meow .pixel-card{:is(.bg-card,[data-slot=card]){background:var(--meow-card2);border:1px solid var(--meow-line)}:is(.bg-card,[data-slot=card]) .pixel-button[class*="bg-background/75"]{background:var(--meow-card)}}
-:root.theme-glass .pixel-card :is(.bg-card,[data-slot=card]){border:1px solid var(--border)}
+:root.theme-meow .pixel-card{:is(.bg-card,[data-slot=card]){background:var(--meow-card2)}:is(.bg-card,[data-slot=card]):not(td,th){border:1px solid var(--meow-line)}:is(.bg-card,[data-slot=card]) .pixel-button[class*="bg-background/75"]{background:var(--meow-card)}}
+:root.theme-glass .pixel-card :is(.bg-card,[data-slot=card]):not(td,th){border:1px solid var(--border)}
+:root.dark:not(.theme-glass,.theme-meow,.theme-sweet) .max-w-\[42\%\].rounded-full{&[style*="124, 58, 237"]{color:#a78bfa!important}&[style*="220, 38, 38"]{color:#f87171!important}&[style*="5, 150, 105"]{color:#34d399!important}&[style*="37, 99, 235"]{color:#60a5fa!important}&[style*="234, 88, 12"]{color:#fb923c!important}&[style*="15, 118, 110"]{color:#2dd4bf!important}}
 :root:not(.theme-glass) tr[data-slot=table-row][class*="bg-primary/15"]{background-color:color-mix(in oklab,var(--primary) 7%,transparent)!important}
 :root:not(.theme-glass) tr[data-slot=table-row][class*="bg-primary/15"]:hover{background-color:color-mix(in oklab,var(--primary) 10%,transparent)!important}
 tr[data-slot=table-row][class*="bg-primary/15"]{--tw-ring-color:color-mix(in oklab,var(--primary) 30%,transparent);--tw-ring-shadow:var(--tw-ring-inset,) 0 0 0 1px var(--tw-ring-color)}
@@ -154,6 +155,7 @@ html&,& body,& body *{-webkit-backdrop-filter:none!important;backdrop-filter:non
 &:root #root :is([data-slot=card],.pixel-card),&:root body [role=dialog] [data-slot=card]{color:var(--foreground)!important;border:1px solid!important;border-color:var(--w2k-frame)!important;border-radius:0!important;background:var(--card)!important;box-shadow:var(--w2k-frame-in)!important;transform:none!important}
 &:root #root [data-slot=card]:has(>[data-slot=card-header]:first-child:not(.flex-1)){padding-top:3px!important}
 &:root #root [data-slot=card]>[data-slot=card-header]:first-child:not(.flex-1){margin-inline:3px;padding:4px 6px;color:#fff;background:var(--w2k-title);--foreground:#fff;--muted-foreground:#fff;--w2k-accent-text:#fff;--destructive:#ffffa0;:is([data-slot=button],input,[data-slot=select-trigger],[data-slot=tabs-list],[data-slot=badge],[role=group]){--foreground:var(--w2k-text);--muted-foreground:var(--w2k-muted);--w2k-accent-text:var(--primary);--destructive:var(--w2k-red)}[data-slot=badge]:not(.bg-primary,.bg-destructive){background:var(--w2k-face)}}
+&:root:not(.dark) .max-w-\[42\%\].rounded-full{&[style*="220, 38, 38"]{color:#a40000!important}&[style*="5, 150, 105"]{color:#005c3a!important}&[style*="234, 88, 12"]{color:#9a3412!important}&[style*="37, 99, 235"]{color:#1d4ed8!important}}
 &:root #root .bg-background\/50{border-color:var(--border)!important;border-radius:var(--w2k-card-radius);background:var(--card)!important}
 &:root body :is(header.app-topbar,[data-slot=sidebar],[data-sidebar=sidebar]){color:var(--foreground)!important;border-color:var(--w2k-dk)!important;background:var(--w2k-face)!important;box-shadow:inset 0 1px var(--w2k-hi),inset 0 -1px var(--w2k-sh)!important}
 &:root body header.app-topbar{border-bottom:1px solid var(--w2k-dk)!important}&:root body .app-brand-link{padding:2px 10px 2px 4px;border:1px solid;border-color:var(--w2k-up);box-shadow:var(--w2k-up-in);font-weight:700}
@@ -231,7 +233,7 @@ html&,& body,& body *{-webkit-backdrop-filter:none!important;backdrop-filter:non
 &:root:root{--radius-sm:0px;--radius-md:0px;--radius-lg:0px;--radius-xl:0px}&:root :is(.rounded,.rounded-xs,.rounded-sm,.rounded-md,.rounded-lg,.rounded-xl,.rounded-2xl,.rounded-t,.rounded-b){border-radius:0}
 &:root body .pixel-card:is(.table-card,.probe-server-table){padding-top:0}
 &:root body [data-slot=input].border-0{border:0!important;background:transparent!important;box-shadow:none!important;min-height:0!important}
-:is(.pixel-card,[data-slot=card]) :is(.bg-card,[data-slot=card]){border:1px solid var(--border)}&.dark :is(.pixel-card,[data-slot=card]) :is(.bg-card,[data-slot=card]){background:var(--background)}
+:is(.pixel-card,[data-slot=card]) :is(.bg-card,[data-slot=card]):not(td,th){border:1px solid var(--border)}&.dark :is(.pixel-card,[data-slot=card]) :is(.bg-card,[data-slot=card]):not(td,th),&.dark :is(.pixel-card,[data-slot=card]) .bg-card :is(td,th).bg-card{background:var(--background)}
 .um-avatar{border-color:var(--border)}
 &:root body [data-slot=sheet-content].inset-x-0{border-inline-width:0!important}
 }
