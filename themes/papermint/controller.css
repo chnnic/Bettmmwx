@@ -1,6 +1,6 @@
 /*
  * MiaoMiaoWuX - PaperMint
- * Version: v2026.12.12-02
+ * Version: v2026.12.12-03
  * Updated: 2026-12-12
  */
 
@@ -271,13 +271,14 @@ html&.dark{color-scheme:dark}
 #root [stroke="#2563eb"]{stroke:var(--primary)}#root [fill="#2563eb"]{fill:var(--primary)}#root [stroke="#16a34a"]{stroke:color-mix(in srgb,var(--primary) 50%,var(--card))}#root [fill="#16a34a"]{fill:color-mix(in srgb,var(--primary) 50%,var(--card))}
 }
 :root.theme-mono{--mono-bg:#fff9f5;--mono-card:#fff;--mono-card2:#f1f5f9;--mono-ink:#0f172a;--mono-ink2:#5d6d82;--mono-line:#cbd5e1;--mono-line-strong:#94a3b8;--mono-bar:#fff9f5e0;--shell-underlay:#fff9f5;--destructive:#dc2626;--primary:#22c55e;--primary-foreground:#102117;--accent:#e6e6fa;--accent-foreground:#2d3748;--ring:#22c55e73;--chart-1:#22c55e;--chart-2:#60a5fa;--chart-3:#a78bfa;--chart-4:#fbbf24;--chart-5:#22d3ee}
-:root.theme-mono.dark{--mono-bg:#111827;--mono-card:#1e293b;--mono-card2:#263449;--mono-ink:#f8fafc;--mono-ink2:#cbd5e1;--mono-line:#3b4a61;--mono-line-strong:#64748b;--mono-bar:#111827e0;--shell-underlay:#111827;--destructive:#fb7185;--chart-2:#60a5fa;--chart-3:#a78bfa;--chart-4:#fbbf24;--chart-5:#22d3ee}
+:root.theme-mono.dark{--mono-bg:#111827;--mono-card:#1e293b;--mono-card2:#263449;--mono-ink:#f8fafc;--mono-ink2:#cbd5e1;--mono-line:#3b4a61;--mono-line-strong:#64748b;--mono-bar:#111827e0;--shell-underlay:#111827;--destructive:#fb7185;--destructive-foreground:#1f1115;--chart-2:#60a5fa;--chart-3:#a78bfa;--chart-4:#fbbf24;--chart-5:#22d3ee}
 :root.theme-mono.dark:where(:not([data-mono-accent])){--primary:#4ade80;--primary-foreground:#102117;--accent:#473f67;--accent-foreground:#f8fafc;--ring:#4ade8085;--chart-1:#4ade80}
 :root.theme-mono #root{:is(.bg-teal-500,.bg-teal-600),[style*="13, 148, 136"]:not(.text-white){background-color:var(--primary)!important}[fill="#0d9488"]{fill:var(--primary)}[stroke="#0d9488"]{stroke:var(--primary)}[stroke="#2563eb"]{stroke:var(--primary)}[fill="#2563eb"]{fill:var(--primary)}[stroke="#16a34a"]{stroke:color-mix(in srgb,var(--primary) 50%,var(--card))}[fill="#16a34a"]{fill:color-mix(in srgb,var(--primary) 50%,var(--card))}}
 :root.theme-mono:not(.dark,[data-mono-accent]) #root :is(.text-primary,.accent-action-btn,.accent-svg-icon){color:#15803d!important}
 :root.theme-mono:not(.dark) #root :is(.text-green-600,.text-emerald-600){color:#22703f}
 :root.theme-mono:not(.dark) #root :is(.bg-muted,.bg-muted\/40)>button.bg-background.shadow-sm{background:var(--mono-card)}
 :where(:root.theme-mono.dark[data-mono-accent]) .text-primary{color:oklch(from var(--mono-accent) max(l,.66) c h)}
+:root.theme-mono.dark body .bg-destructive.text-white:not(.dark\:bg-destructive\/60,.dark\:bg-destructive\/70){color:var(--destructive-foreground)}
 :root.dark:not(.theme-glass,.theme-meow,.theme-sweet) #root span.max-w-\[42\%\].rounded-full{filter:brightness(1.5)}
 :root:not(.dark,.theme-glass,.theme-meow,.theme-sweet) #root .recharts-treemap-depth-2 text,:root.dark:not(.theme-glass,.theme-meow,.theme-sweet) #root .recharts-treemap-depth-2 rect:is([fill-opacity="1"],[fill-opacity^="0.8"],[fill-opacity^="0.7"])+text{fill:#000;stroke:#ffffff47}
 :root.dark:not(.theme-glass,.theme-meow,.theme-sweet){--color-gray-800:#2a374c;--color-green-950:#0a4423;--color-amber-950:#5c2c08;--color-blue-950:#202f61;--color-emerald-950:#0e392e;--color-orange-950:#552315;--color-red-900:#922928;--color-violet-950:#3a1f77;--color-yellow-950:#4d290e;--color-sky-950:#163d5a;--color-violet-900:#5625a6}:root.dark:not(.theme-glass,.theme-meow,.theme-sweet) #root span[style*="37, 99, 235"]:not(.rounded-full){color:var(--primary)!important}

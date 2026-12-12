@@ -1,6 +1,6 @@
 /*
  * MiaoMiaoWuX - Fluent 11
- * Version: v2026.12.12-02
+ * Version: v2026.12.12-03
  * Updated: 2026-12-12
  */
 
@@ -244,7 +244,7 @@ html&{scrollbar-width:thin;scrollbar-color:var(--w11-strong) #0000}
 &:root body [data-slot=sheet-content].inset-x-0{border-inline-width:0!important}
 }
 :root.theme-mono{--mono-bg:var(--w11-light-page);--mono-card:var(--w11-light-surface);--mono-card2:#ededed;--mono-ink:var(--w11-light-ink);--mono-ink2:#5c5c5c;--mono-line:#e0e0e0;--mono-line-strong:#d1d1d1;--mono-bar:#f3f3f3e0;--shell-underlay:var(--w11-light-page);--destructive:#c42b1c;--w11-accent-text:var(--w11-light-accent-text);--primary:var(--w11-light-accent);--primary-foreground:#fff;--accent:#e8e8e8;--accent-foreground:#1b1b1b;--ring:#005fb840;--chart-1:#0078d4;--chart-2:#107c10;--chart-3:#8764b8;--chart-4:#b3760b;--chart-5:#038387}
-:root.theme-mono.dark{--mono-bg:var(--w11-dark-page);--mono-card:var(--w11-dark-surface);--mono-card2:#363636;--mono-ink:var(--w11-dark-ink);--mono-ink2:#c5c5c5;--mono-line:#3d3d3d;--mono-line-strong:#4d4d4d;--mono-bar:#202020e0;--shell-underlay:var(--w11-dark-page);--destructive:#ff99a4;--w11-accent-text:var(--w11-dark-accent-text);--chart-2:#6ccb5f;--chart-3:#b4a0ff;--chart-4:#f7b955;--chart-5:#3fd4b4}
+:root.theme-mono.dark{--mono-bg:var(--w11-dark-page);--mono-card:var(--w11-dark-surface);--mono-card2:#363636;--mono-ink:var(--w11-dark-ink);--mono-ink2:#c5c5c5;--mono-line:#3d3d3d;--mono-line-strong:#4d4d4d;--mono-bar:#202020e0;--shell-underlay:var(--w11-dark-page);--destructive:#ff99a4;--destructive-foreground:#000;--w11-accent-text:var(--w11-dark-accent-text);--chart-2:#6ccb5f;--chart-3:#b4a0ff;--chart-4:#f7b955;--chart-5:#3fd4b4}
 :root.theme-mono.dark:where(:not([data-mono-accent])){--primary:var(--w11-dark-accent);--primary-foreground:#000;--accent:#3f3f3f;--accent-foreground:#fff;--ring:#60cdff47;--chart-1:var(--w11-dark-accent)}
 :root.theme-mono[data-mono-accent]{--chart-5:var(--mono-accent);--chart-2:color-mix(in srgb,var(--mono-accent) 50%,var(--mono-card))}
 :root.theme-mono #root{:is(.bg-teal-500,.bg-teal-600),[style*="13, 148, 136"]:not(.text-white){background-color:var(--primary)!important}[fill="#0d9488"]{fill:var(--primary)}[stroke="#0d9488"]{stroke:var(--primary)}[stroke="#2563eb"]{stroke:var(--chart-5)}[fill="#2563eb"]{fill:var(--chart-5)}[stroke="#16a34a"]{stroke:var(--chart-2)}[fill="#16a34a"]{fill:var(--chart-2)}& span[style*="37, 99, 235"]:not(.rounded-full){color:var(--chart-5)!important}& span[style*="22, 163, 74"]{color:var(--chart-2)!important}}
@@ -252,6 +252,7 @@ html&{scrollbar-width:thin;scrollbar-color:var(--w11-strong) #0000}
 :root.theme-mono:not(.dark) #root :is(.text-green-600,.text-emerald-600){color:#22703f}
 :root.theme-mono:not(.dark) #root :is(.bg-muted,.bg-muted\/40)>button.bg-background.shadow-sm{background:var(--mono-card)}
 :where(:root.theme-mono.dark[data-mono-accent]) .text-primary{color:oklch(from var(--mono-accent) max(l,.66) c h)}
+:root.theme-mono.dark body .bg-destructive.text-white:not(.dark\:bg-destructive\/60,.dark\:bg-destructive\/70){color:var(--destructive-foreground)}
 :root.dark:not(.theme-glass,.theme-meow,.theme-sweet) #root span.max-w-\[42\%\].rounded-full{filter:brightness(1.5)}
 :root:not(.dark,.theme-glass,.theme-meow,.theme-sweet) #root .recharts-treemap-depth-2 text,:root.dark:not(.theme-glass,.theme-meow,.theme-sweet) #root .recharts-treemap-depth-2 rect:is([fill-opacity="1"],[fill-opacity^="0.8"],[fill-opacity^="0.7"])+text{fill:#000;stroke:#ffffff47}
 :root.dark:not(.theme-glass,.theme-meow,.theme-sweet){--color-gray-800:oklch(.345 .012 257);--color-slate-800:oklch(.345 .012 257);--color-green-950:oklch(.345 .06 153);--color-emerald-950:oklch(.345 .05 172);--color-amber-950:oklch(.35 .07 46);--color-orange-950:oklch(.345 .075 36);--color-yellow-950:oklch(.35 .06 54);--color-blue-950:oklch(.335 .08 268);--color-sky-950:oklch(.345 .06 243);--color-purple-950:oklch(.345 .12 303);--color-red-950:oklch(.335 .09 26);--color-red-900:#8d2423;--color-violet-950:#3d227a;--color-violet-900:#5a2baa;--color-neutral-500:#888888;--color-slate-500:#7689a3}:root.theme-mono:not(.dark){--color-amber-100:#fbf0c3;--color-gray-100:#f0f1f3;--color-green-100:#d8f9e3}

@@ -1,6 +1,6 @@
 /*
  * MiaoMiaoWuX - Classic 2000
- * Version: v2026.12.12-02
+ * Version: v2026.12.12-03
  * Updated: 2026-12-12
  */
 
@@ -238,13 +238,14 @@ html&,& body,& body *{-webkit-backdrop-filter:none!important;backdrop-filter:non
 &:root body [data-slot=sheet-content].inset-x-0{border-inline-width:0!important}
 }
 :root.theme-mono{--mono-bg:var(--w2k-light-face);--mono-card:var(--w2k-light-window);--mono-card2:#eceae4;--mono-ink:var(--w2k-light-text);--mono-ink2:#404040;--mono-line:#a8a49c;--mono-line-strong:#808080;--mono-bar:#d4d0c8e0;--shell-underlay:var(--w2k-light-face);--destructive:#a00000;--w2k-accent-text:var(--w2k-light-highlight);--primary:var(--w2k-light-highlight);--primary-foreground:#fff;--accent:#c9d8ef;--accent-foreground:#0a246a;--ring:#0a246a40;--chart-1:#3a6ea5;--chart-2:#1f7a48;--chart-3:#8f6400;--chart-4:#a0522d;--chart-5:#007a7a}
-:root.theme-mono.dark{--mono-bg:var(--w2k-dark-window);--mono-card:var(--w2k-dark-face);--mono-card2:#3a3a3a;--mono-ink:var(--w2k-dark-text);--mono-ink2:#c0c0c0;--mono-line:#4c4c4c;--mono-line-strong:#787878;--mono-bar:#161616e0;--shell-underlay:var(--w2k-dark-window);--destructive:#ff8a80;--w2k-accent-text:#a6caf0;--chart-2:#5fc08f;--chart-3:#e0b040;--chart-4:#e08a5a;--chart-5:#4fc4c4}
+:root.theme-mono.dark{--mono-bg:var(--w2k-dark-window);--mono-card:var(--w2k-dark-face);--mono-card2:#3a3a3a;--mono-ink:var(--w2k-dark-text);--mono-ink2:#c0c0c0;--mono-line:#4c4c4c;--mono-line-strong:#787878;--mono-bar:#161616e0;--shell-underlay:var(--w2k-dark-window);--destructive:#ff8a80;--destructive-foreground:#000;--w2k-accent-text:#a6caf0;--chart-2:#5fc08f;--chart-3:#e0b040;--chart-4:#e08a5a;--chart-5:#4fc4c4}
 :root.theme-mono.dark:where(:not([data-mono-accent])){--primary:#6fa8dc;--primary-foreground:#000;--accent:#2a4d85;--accent-foreground:#fff;--ring:#6fa8dc47;--chart-1:#6fa8dc}
 :root.theme-mono[data-mono-accent]{--chart-5:var(--mono-accent);--chart-2:color-mix(in srgb,var(--mono-accent) 50%,var(--mono-card))}
 :root.theme-mono #root{:is(.bg-teal-500,.bg-teal-600),[style*="13, 148, 136"]:not(.text-white){background-color:var(--primary)!important}[fill="#0d9488"]{fill:var(--primary)}[stroke="#0d9488"]{stroke:var(--primary)}[stroke="#2563eb"]{stroke:var(--chart-5)}[fill="#2563eb"]{fill:var(--chart-5)}[stroke="#16a34a"]{stroke:var(--chart-2)}[fill="#16a34a"]{fill:var(--chart-2)}& span[style*="37, 99, 235"]:not(.rounded-full){color:var(--chart-5)!important}& span[style*="22, 163, 74"]{color:var(--chart-2)!important}}
 :root.theme-mono:not([data-mono-accent]) body :is(.text-primary,.accent-action-btn,.accent-svg-icon){color:var(--w2k-accent-text)!important}
 :root.theme-mono:not(.dark) #root :is(.bg-muted,.bg-muted\/40)>button.bg-background.shadow-sm{background:var(--mono-card)}
 :where(:root.theme-mono.dark[data-mono-accent]) .text-primary{color:oklch(from var(--mono-accent) max(l,.66) c h)}
+:root.theme-mono.dark body .bg-destructive.text-white:not(.dark\:bg-destructive\/60,.dark\:bg-destructive\/70){color:var(--destructive-foreground)}
 :root.dark:not(.theme-glass,.theme-meow,.theme-sweet) #root span.max-w-\[42\%\].rounded-full{filter:brightness(1.5)}
 :root:not(.dark,.theme-glass,.theme-meow,.theme-sweet) #root .recharts-treemap-depth-2 text,:root.dark:not(.theme-glass,.theme-meow,.theme-sweet) #root .recharts-treemap-depth-2 rect:is([fill-opacity="1"],[fill-opacity^="0.8"],[fill-opacity^="0.7"])+text{fill:#000;stroke:#ffffff47}
 :root.dark:not(.theme-glass,.theme-meow,.theme-sweet){--color-blue-950:#233366;--color-gray-800:#2b3747;--color-red-900:#8f2625;--color-yellow-950:#522e14;--color-sky-950:#1c435f;--color-violet-900:#5a2baa;--color-neutral-500:#898989;--color-slate-500:#788aa5}::-webkit-scrollbar-button:start:increment,::-webkit-scrollbar-button:end:decrement{display:none}::-webkit-scrollbar-button:vertical:decrement{background-image:conic-gradient(from 135deg at 50% 0,var(--w2k-text) 90deg,#0000 0);background-size:8px 4px}::-webkit-scrollbar-button:vertical:increment{background-image:conic-gradient(from -45deg at 50% 100%,var(--w2k-text) 90deg,#0000 0);background-size:8px 4px}::-webkit-scrollbar-button:horizontal:decrement{background-image:conic-gradient(from 45deg at 0 50%,var(--w2k-text) 90deg,#0000 0);background-size:4px 8px}::-webkit-scrollbar-button:horizontal:increment{background-image:conic-gradient(from 225deg at 100% 50%,var(--w2k-text) 90deg,#0000 0);background-size:4px 8px}
