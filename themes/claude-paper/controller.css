@@ -1,7 +1,7 @@
 /*
  * MiaoMiaoWuX - Claude Paper
- * Version: v2026.12.12-03
- * Updated: 2026-12-12
+ * Version: v2026.12.16-01
+ * Updated: 2026-12-16
  */
 
 :root {
@@ -77,7 +77,7 @@ body [data-slot=card].max-w-sm:has(#username):has(#password){max-width:27rem}
 #root :is([data-slot=checkbox],[aria-label^=\89e3\9501]){position:relative}
 #root :is([data-slot=checkbox],[data-slot=switch],[aria-label^=\89e3\9501]):after{content:"";position:absolute;inset:-8px}
 #root [data-slot=switch]:after{inset:-8px 0}
-#root .text-\[10px\]{font-size:11px}
+#root .text-\[10px\]:not(.text-slate-100 *){font-size:11px}
 :root:root .app-topbar nav [data-nav-item]{font-size:13px}
 :root:root :is(.dashboard-page [data-slot=card-description],.dashboard-range-control [data-slot=button]){font-size:12px}
 #root main aside :is(.h-7,.border-t.py-1,.border-t.pt-1\.5):has(>.truncate){height:auto;min-height:28px;padding-block:4px}
@@ -89,7 +89,7 @@ body [data-slot=card].max-w-sm:has(#username):has(#password){max-width:27rem}
 @media(max-width:767px){#root main>.fixed:has(.react-flow) aside.order-3{>.overflow-y-auto{flex:none;max-height:min(440px,52dvh);overscroll-behavior-y:contain}>div:last-child:not(:first-child){position:sticky;bottom:0;z-index:5}}}
 #root .flex-\[1_1_280px\]{max-width:100%}
 @media(max-width:359px){#root .flex-wrap>.flex-\[1_1_240px\]{padding-inline:12px;>.flex.gap-2>.flex-1{padding-inline:8px}}}
-@media(min-width:768px){#root .md\:sticky.bg-card\/95 .flex-wrap.gap-2:has(>:nth-child(13)){max-height:clamp(5.5rem,22vh,12.5rem);overflow-y:auto;overscroll-behavior:contain;padding:2px;scrollbar-width:thin}:root:not(.theme-glass,.theme-meow,.theme-sweet,.theme-mono) #root .md\:sticky.bg-card\/95{background:var(--card)!important;box-shadow:0 -6px var(--card)}}
+@media(min-width:768px){#root .md\:sticky.bg-card\/95 .flex-wrap.gap-2:has(>:nth-child(13)){max-height:clamp(5.5rem,22vh,12.5rem);overflow-y:auto;overscroll-behavior:contain;padding:2px;scrollbar-width:thin}:root:not(.theme-glass,.theme-meow,.theme-sweet,.theme-pixel-room,.theme-mono) #root .md\:sticky.bg-card\/95{background:var(--card)!important;box-shadow:0 -6px var(--card)}}
 #root .space-y-2.p-3:has(>.flex>[aria-label=\66f4\591a\64cd\4f5c]){position:relative}
 #root .space-y-2.p-3>.flex>[aria-label=\66f4\591a\64cd\4f5c]{position:absolute;right:12px;bottom:12px;width:36px!important;height:36px!important}
 #root .space-y-2.p-3:has(>.flex>[aria-label=\66f4\591a\64cd\4f5c]){>.border-t:last-child{padding-right:44px}>.border-t:last-child>[data-slot=button]{flex:1 1 0;min-width:0;padding-inline:6px!important;gap:4px!important}}
@@ -108,14 +108,14 @@ body [data-slot=card].max-w-sm:has(#username):has(#password){max-width:27rem}
 :root.theme-meow.dark :is([data-slot=input],[data-slot=textarea],[data-slot=select-trigger],[data-slot=tabs-list]){border:1px solid var(--meow-line)}
 :root.theme-meow .pixel-card{:is(.bg-card,[data-slot=card]){background:var(--meow-card2)}:is(.bg-card,[data-slot=card]):not(td,th){border:1px solid var(--meow-line)}:is(.bg-card,[data-slot=card]) .pixel-button[class*="bg-background/75"]{background:var(--meow-card)}}
 :root.theme-glass .pixel-card :is(.bg-card,[data-slot=card]):not(td,th){border:1px solid var(--border)}
-:root.dark:not(.theme-glass,.theme-meow,.theme-sweet) .max-w-\[42\%\].rounded-full{&[style*="124, 58, 237"]{color:#a78bfa!important}&[style*="220, 38, 38"]{color:#f87171!important}&[style*="5, 150, 105"]{color:#34d399!important}&[style*="37, 99, 235"]{color:#60a5fa!important}&[style*="234, 88, 12"]{color:#fb923c!important}&[style*="15, 118, 110"]{color:#2dd4bf!important}}
+:root.dark:not(.theme-glass,.theme-meow,.theme-sweet,.theme-pixel-room) .max-w-\[42\%\].rounded-full{&[style*="124, 58, 237"]{color:#a78bfa!important}&[style*="220, 38, 38"]{color:#f87171!important}&[style*="5, 150, 105"]{color:#34d399!important}&[style*="37, 99, 235"]{color:#60a5fa!important}&[style*="234, 88, 12"]{color:#fb923c!important}&[style*="15, 118, 110"]{color:#2dd4bf!important}}
 :root:not(.theme-glass) tr[data-slot=table-row][class*="bg-primary/15"]{background-color:color-mix(in oklab,var(--primary) 7%,transparent)!important}
 :root:not(.theme-glass) tr[data-slot=table-row][class*="bg-primary/15"]:hover{background-color:color-mix(in oklab,var(--primary) 10%,transparent)!important}
 tr[data-slot=table-row][class*="bg-primary/15"]{--tw-ring-color:color-mix(in oklab,var(--primary) 30%,transparent);--tw-ring-shadow:var(--tw-ring-inset,) 0 0 0 1px var(--tw-ring-color)}
 :root.theme-meow :is(.app-topbar-inner,aside.app-blur-shell){-webkit-backdrop-filter:none;backdrop-filter:none}
 .fixed.inset-x-0.bottom-0>.flex.overflow-x-auto:has(>button.w-16.shrink-0){display:grid;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:4px;overflow-x:visible}.fixed.inset-x-0.bottom-0>.flex.overflow-x-auto>button.w-16.shrink-0{width:auto;min-width:0}
 .flex-col.gap-2>.flex.items-baseline.justify-between>b.text-lg{flex-shrink:0;max-width:100%}
-:root:not(.dark) #root :is(.text-amber-500,.text-amber-400):is(svg,svg *),:root:not(.dark) #root :is(.text-amber-500,.text-amber-400) svg{color:#b45309}:root:not(.dark) #root :is(button,a).text-red-600{color:#c10007}:root.dark #root :is(button,a).text-red-600:not([class*="dark:text-"]),:root.dark .text-red-600:not([class*="dark:text-"]){color:#f87171}
+:root:not(.dark) #root :is(.text-amber-500,.text-amber-400):is(svg,svg *):not(.text-slate-100 *),:root:not(.dark) #root :is(.text-amber-500,.text-amber-400) svg{color:#b45309}:root:not(.dark) #root :is(button,a).text-red-600{color:#c10007}:root.dark #root :is(button,a).text-red-600:not([class*="dark:text-"]),:root.dark .text-red-600:not([class*="dark:text-"]){color:#f87171}
 :root.dark #root .text-blue-600:not([class*="dark:text-"]){color:#60a5fa}
 [data-slot=dialog-content].inset-0.w-screen{border-radius:0!important;border-width:0!important;box-shadow:none!important}
 [data-slot=dialog-content].inset-0.w-screen .flex.flex-col.space-y-2>.flex.flex-wrap.gap-1:has(>button:nth-child(13)){max-height:9.5rem;overflow-y:auto;overscroll-behavior:contain}
@@ -137,7 +137,7 @@ tr[data-slot=table-row][class*="bg-primary/15"]{--tw-ring-color:color-mix(in okl
 #root th.w-2\/5{width:34%;&~th.text-right{width:1%;padding-left:12px}}
 #root td.max-w-0.py-2:not(.truncate)~td.text-right{padding-left:12px}
 #root main.container>.grid.gap-6>.space-y-6{min-width:0}.flex.flex-wrap.justify-between.border-dashed>p.flex-1{flex-basis:12rem}
-:where(:root:not(.theme-glass,.theme-meow,.theme-sweet,.theme-mono)){
+:where(:root:not(.theme-glass,.theme-meow,.theme-sweet,.theme-pixel-room,.theme-mono)){
 &:root body #root [role=group].bg-muted.inline-flex:has(>[data-slot=button][aria-pressed]){padding:4px!important;border:0!important;border-radius:calc(var(--claude-control-radius) + 3px)!important;background:var(--muted)!important;box-shadow:none!important;>[data-slot=button]{color:var(--muted-foreground)!important;border:1px solid transparent!important;border-radius:var(--claude-control-radius)!important;background:transparent!important;box-shadow:none!important;transform:none!important}>[aria-pressed=true]{color:var(--accent-foreground)!important;background:var(--card)!important;border-color:var(--border)!important;font-weight:600!important}}
 &:root #root :is(.bg-muted,.bg-muted\/40)>button.bg-background.shadow-sm{color:var(--accent-foreground);background:var(--card);box-shadow:0 0 0 1px var(--border),0 1px 3px #0000001a}&:root.dark #root :is(.bg-muted,.bg-muted\/40)>button.bg-background.shadow-sm{background:var(--background)}
 &:root body :is([data-slot=dialog-content],[data-slot=sheet-content]) .sticky.bottom-0.bg-background{background:var(--popover)!important}
@@ -246,7 +246,7 @@ html&{scrollbar-width:thin;scrollbar-color:var(--input) var(--background)}
 :root.theme-mono:not(.dark) #root :is(.bg-muted,.bg-muted\/40)>button.bg-background.shadow-sm{background:var(--mono-card)}
 :where(:root.theme-mono.dark[data-mono-accent]) .text-primary{color:oklch(from var(--mono-accent) max(l,.66) c h)}
 :root.theme-mono.dark body .bg-destructive.text-white:not(.dark\:bg-destructive\/60,.dark\:bg-destructive\/70){color:var(--destructive-foreground)}
-:root.dark:not(.theme-glass,.theme-meow,.theme-sweet) #root span.max-w-\[42\%\].rounded-full{filter:brightness(1.5)}
-:root:not(.dark,.theme-glass,.theme-meow,.theme-sweet) #root .recharts-treemap-depth-2 text,:root.dark:not(.theme-glass,.theme-meow,.theme-sweet) #root .recharts-treemap-depth-2 rect:is([fill-opacity="1"],[fill-opacity^="0.8"],[fill-opacity^="0.7"])+text{fill:#000;stroke:#ffffff47}
-:root.dark:not(.theme-glass,.theme-meow,.theme-sweet){--color-gray-800:oklch(.33 .014 75);--color-green-950:oklch(.335 .05 152);--color-amber-950:oklch(.345 .06 58);--color-blue-950:oklch(.32 .05 245);--color-sky-950:oklch(.36 .045 230);--color-purple-950:oklch(.335 .07 312);--color-yellow-950:oklch(.34 .055 82);--color-slate-800:oklch(.33 .014 75);--color-red-900:#7f372b;--color-violet-950:#3a304e;--color-violet-900:#4b3c66;--color-neutral-500:#8d877f;--color-slate-500:#8e8880}:root.theme-mono:not(.dark){--color-gray-100:#f1f2f4;--color-green-100:#d8f9e3}
+:root.dark:not(.theme-glass,.theme-meow,.theme-sweet,.theme-pixel-room) #root span.max-w-\[42\%\].rounded-full{filter:brightness(1.5)}
+:root:not(.dark,.theme-glass,.theme-meow,.theme-sweet,.theme-pixel-room) #root .recharts-treemap-depth-2 text,:root.dark:not(.theme-glass,.theme-meow,.theme-sweet,.theme-pixel-room) #root .recharts-treemap-depth-2 rect:is([fill-opacity="1"],[fill-opacity^="0.8"],[fill-opacity^="0.7"])+text{fill:#000;stroke:#ffffff47}
+:root.dark:not(.theme-glass,.theme-meow,.theme-sweet,.theme-pixel-room){--color-gray-800:oklch(.33 .014 75);--color-green-950:oklch(.335 .05 152);--color-amber-950:oklch(.345 .06 58);--color-blue-950:oklch(.32 .05 245);--color-sky-950:oklch(.36 .045 230);--color-purple-950:oklch(.335 .07 312);--color-yellow-950:oklch(.34 .055 82);--color-slate-800:oklch(.33 .014 75);--color-red-900:#7f372b;--color-violet-950:#3a304e;--color-violet-900:#4b3c66;--color-neutral-500:#8d877f;--color-slate-500:#8e8880}:root.theme-mono:not(.dark){--color-gray-100:#f1f2f4;--color-green-100:#d8f9e3}
 *,*:before,*:after{animation:none!important;transition:none!important;scroll-behavior:auto!important}.animate-spin{animation:spin 1s linear infinite!important}.sonner-loading-bar{animation:sonner-spin 1.2s linear infinite!important}.mmw-ip-marquee{animation:mmw-ip-marquee var(--mmw-marquee-dur,8s) ease-in-out infinite!important}
