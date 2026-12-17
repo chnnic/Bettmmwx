@@ -1,7 +1,7 @@
 /*
  * MiaoMiaoWuX - Lumina Platinum Gold
- * Version: v2026.12.16-01
- * Updated: 2026-12-16
+ * Version: v2026.12.17-01
+ * Updated: 2026-12-17
  */
 
 :root {
@@ -136,7 +136,7 @@ tr[data-slot=table-row][class*="bg-primary/15"]{--tw-ring-color:color-mix(in okl
 #root main.container>.grid.gap-6>.space-y-6{min-width:0}.flex.flex-wrap.justify-between.border-dashed>p.flex-1{flex-basis:12rem}
 :where(:root:not(.theme-glass,.theme-meow,.theme-sweet,.theme-pixel-room,.theme-mono)){
 &:root body #root [role=group].bg-muted.inline-flex:has(>[data-slot=button][aria-pressed]){padding:3px!important;border:0!important;background:var(--card)!important;box-shadow:0 1px 3px #0000001a,0 1px 2px -1px #0000001a!important;>[data-slot=button]{border-color:#0000!important;background:#0000!important;box-shadow:none!important;transform:none!important}>[aria-pressed=true]{color:#171107!important;border-color:#a87c22ad!important;background:var(--lc0)!important;box-shadow:var(--lc1)!important}}
-&:root #root :is(.bg-muted,.bg-muted\/40)>button.bg-background.shadow-sm{color:#171107;background:var(--lc0);box-shadow:0 0 0 1px #a87c22ad,var(--lc1)}&:root #root :is(.bg-muted,.bg-muted\/40)>button.bg-background.shadow-sm>.text-muted-foreground{color:inherit;opacity:.72}
+&:root #root :is(.bg-muted,.bg-muted\/40)>button:is(.bg-background.shadow-sm,.aria-pressed\:shadow-sm[aria-pressed=true]){color:#171107;background:var(--lc0);box-shadow:0 0 0 1px #a87c22ad,var(--lc1)}&:root #root :is(.bg-muted,.bg-muted\/40)>button.bg-background.shadow-sm>.text-muted-foreground{color:inherit;opacity:.72}
 &:root body :is([data-slot=dialog-content],[data-slot=sheet-content]) .sticky.bottom-0.bg-background{background:var(--popover)!important}
 &:root body #root [data-slot=popover-trigger][role=combobox]{height:2rem;border:1px solid var(--input)!important;background:var(--card)!important;box-shadow:none!important}&.dark body #root [data-slot=popover-trigger][role=combobox]{color:#f2eadb!important;border-color:#dfb65a6b!important;background:#2a261e!important;box-shadow:0 1px #ffe8b40f inset!important}
 &.theme-anime:not(.dark) #root header :is(a,button).bg-primary\/20.text-primary{color:#fff!important}
@@ -244,9 +244,9 @@ html&,& body,& body *{-webkit-backdrop-filter:none!important;backdrop-filter:non
 :root.theme-mono.dark:where(:not([data-mono-accent])){--primary:#dfb65a;--primary-foreground:#171108;--accent:#2b2519;--accent-foreground:#f1d28a;--ring:#d7aa4d66;--chart-1:#e0b557}
 :root.theme-mono #root{:is(.bg-teal-500,.bg-teal-600),[style*="13, 148, 136"]:not(.text-white){background-color:var(--primary)!important}[fill="#0d9488"]{fill:var(--primary)}[stroke="#0d9488"]{stroke:var(--primary)}[stroke="#2563eb"]{stroke:var(--chart-1)}[fill="#2563eb"]{fill:var(--chart-1)}[stroke="#16a34a"]{stroke:var(--chart-2)}[fill="#16a34a"]{fill:var(--chart-2)}}
 :root.theme-mono[data-mono-accent]{--chart-2:color-mix(in srgb,var(--mono-accent) 50%,var(--mono-card))}
-:root.theme-mono:not(.dark) #root .text-primary:not(.bg-primary){color:var(--accent-foreground)}
+:root.theme-mono:not(.dark) #root :is(.text-primary:not(.bg-primary),.aria-pressed\:text-primary[aria-pressed=true]){color:var(--accent-foreground)}
 :root.theme-mono:not(.dark) #root :is(.text-green-600,.text-emerald-600){color:#22703f}
-:root.theme-mono:not(.dark) #root :is(.bg-muted,.bg-muted\/40)>button.bg-background.shadow-sm{background:var(--mono-card)}
+:root.theme-mono:not(.dark) #root :is(.bg-muted,.bg-muted\/40)>button:is(.bg-background.shadow-sm,.aria-pressed\:shadow-sm[aria-pressed=true]){background:var(--mono-card)}
 :where(:root.theme-mono.dark[data-mono-accent]) .text-primary{color:oklch(from var(--mono-accent) max(l,.66) c h)}
 :root.theme-mono.dark body .bg-destructive.text-white:not(.dark\:bg-destructive\/60,.dark\:bg-destructive\/70){color:var(--destructive-foreground)}
 :root.dark:not(.theme-glass,.theme-meow,.theme-sweet,.theme-pixel-room) #root span.max-w-\[42\%\].rounded-full{filter:brightness(1.5)}
