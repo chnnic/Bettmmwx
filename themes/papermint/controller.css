@@ -1,7 +1,7 @@
 /*
  * MiaoMiaoWuX - PaperMint
- * Version: v2026.12.17-01
- * Updated: 2026-12-17
+ * Version: v2026.12.18-01
+ * Updated: 2026-12-18
  */
 
 @import url("https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap");
@@ -257,7 +257,7 @@ html&.dark{color-scheme:dark}
 @media(prefers-reduced-motion:reduce){& *,& *:before,& *:after{scroll-behavior:auto!important;transition-duration:.01ms!important;animation-duration:.01ms!important;animation-iteration-count:1!important}}
 @media(prefers-contrast:more){&:root{--input:var(--paper-ink)}[data-slot=card],:is([data-slot=button],.pixel-button),[data-slot=input],[data-slot=textarea]{border-color:var(--foreground)!important}}
 @media(max-width:1023px){& main .react-flow__renderer:after{content:"\6309\4f4f\6b64\680f\62d6\52a8\753b\5e03";display:var(--paper-mobile-canvas-pan-strip,flex);letter-spacing:.2em;color:var(--muted-foreground);background:color-mix(in srgb,var(--muted) 82%,transparent);border-top:1px dashed var(--border)}& main .react-flow{--xy-controls-button-background-color:var(--card);--xy-controls-button-background-color-hover:var(--accent);--xy-controls-button-color:var(--foreground);--xy-controls-button-border-color:var(--border)}}#root [data-slot=badge].bg-green-500{background:#2f7d4f}&:root:not(.dark) #root :is(.text-green-600,.text-emerald-600){color:#22703f}&:root:not(.dark) #root .text-amber-600{color:#985008}&:root:not(.dark) #root .text-cyan-600{color:#0b6577}&:root:not(.dark) #root .bg-primary\/10.text-primary{color:var(--accent-foreground)}
-&:root:not(.dark,.theme-premium) #root :is(.text-primary:not(.bg-primary\/10,[aria-current],[data-status=active],[data-state=open],[data-slot=dropdown-menu-trigger]),.accent-action-btn,.accent-svg-icon){color:#15803d!important}&:root.theme-premium:not(.dark){--primary-foreground:#171107!important}&:root.theme-premium:not(.dark) #root .text-primary:not(.bg-primary\/10,[aria-current],[data-status=active],[data-state=open],[data-slot=dropdown-menu-trigger]){color:#7d5a1c}
+&:root:not(.dark,.theme-premium) #root :is(.text-primary:not(.bg-primary\/10,[aria-current],[data-status=active],[data-state=open],[data-slot=dropdown-menu-trigger]),.accent-action-btn,.accent-svg-icon),&:root:not(.dark,.theme-premium) body>:not(#root) .text-primary:not(.bg-primary\/10){color:#15803d!important}&:root.theme-premium:not(.dark){--primary-foreground:#171107!important}&:root.theme-premium:not(.dark) #root .text-primary:not(.bg-primary\/10,[aria-current],[data-status=active],[data-state=open],[data-slot=dropdown-menu-trigger]){color:#7d5a1c}
 @media(max-width:767px){#root main>.fixed:has(.react-flow) aside.order-3>div:last-child:not(:first-child){background:var(--card)}}
 [data-slot=sheet-content].rounded-t-2xl{border:1px solid var(--border)!important;border-radius:16px!important}
 #root .flex.overflow-hidden.rounded-md.border:has(>[data-slot=button]):not(:has(>:not([data-slot=button]))){border-color:transparent!important}
@@ -274,11 +274,11 @@ html&.dark{color-scheme:dark}
 :root.theme-mono.dark{--mono-bg:#111827;--mono-card:#1e293b;--mono-card2:#263449;--mono-ink:#f8fafc;--mono-ink2:#cbd5e1;--mono-line:#3b4a61;--mono-line-strong:#64748b;--mono-bar:#111827e0;--shell-underlay:#111827;--destructive:#fb7185;--destructive-foreground:#1f1115;--chart-2:#60a5fa;--chart-3:#a78bfa;--chart-4:#fbbf24;--chart-5:#22d3ee}
 :root.theme-mono.dark:where(:not([data-mono-accent])){--primary:#4ade80;--primary-foreground:#102117;--accent:#473f67;--accent-foreground:#f8fafc;--ring:#4ade8085;--chart-1:#4ade80}
 :root.theme-mono #root{:is(.bg-teal-500,.bg-teal-600),[style*="13, 148, 136"]:not(.text-white){background-color:var(--primary)!important}[fill="#0d9488"]{fill:var(--primary)}[stroke="#0d9488"]{stroke:var(--primary)}[stroke="#2563eb"]{stroke:var(--primary)}[fill="#2563eb"]{fill:var(--primary)}[stroke="#16a34a"]{stroke:color-mix(in srgb,var(--primary) 50%,var(--card))}[fill="#16a34a"]{fill:color-mix(in srgb,var(--primary) 50%,var(--card))}}
-:root.theme-mono:not(.dark,[data-mono-accent]) #root :is(.text-primary,.aria-pressed\:text-primary[aria-pressed=true],.accent-action-btn,.accent-svg-icon){color:#15803d!important}
+:root.theme-mono:not(.dark,[data-mono-accent]) :is(#root :is(.text-primary,.aria-pressed\:text-primary[aria-pressed=true],.accent-action-btn,.accent-svg-icon),body>:not(#root) .text-primary){color:#15803d!important}
 :root.theme-mono:not(.dark) #root :is(.text-green-600,.text-emerald-600){color:#22703f}
 :root.theme-mono:not(.dark) #root :is(.bg-muted,.bg-muted\/40)>button:is(.bg-background.shadow-sm,.aria-pressed\:shadow-sm[aria-pressed=true]){background:var(--mono-card)}
 :where(:root.theme-mono.dark[data-mono-accent]) .text-primary{color:oklch(from var(--mono-accent) max(l,.66) c h)}
-:root.theme-mono.dark body .bg-destructive.text-white:not(.dark\:bg-destructive\/60,.dark\:bg-destructive\/70){color:var(--destructive-foreground)}
+:root.dark:not(.theme-glass,.theme-meow,.theme-sweet,.theme-pixel-room) body .bg-destructive.text-white:not(.dark\:bg-destructive\/60,.dark\:bg-destructive\/70){color:var(--destructive-foreground)}
 :root.dark:not(.theme-glass,.theme-meow,.theme-sweet,.theme-pixel-room) #root span.max-w-\[42\%\].rounded-full{filter:brightness(1.5)}
 :root:not(.dark,.theme-glass,.theme-meow,.theme-sweet,.theme-pixel-room) #root .recharts-treemap-depth-2 text,:root.dark:not(.theme-glass,.theme-meow,.theme-sweet,.theme-pixel-room) #root .recharts-treemap-depth-2 rect:is([fill-opacity="1"],[fill-opacity^="0.8"],[fill-opacity^="0.7"])+text{fill:#000;stroke:#ffffff47}
 :root.dark:not(.theme-glass,.theme-meow,.theme-sweet,.theme-pixel-room){--color-gray-800:#2a374c;--color-green-950:#0a4423;--color-amber-950:#5c2c08;--color-blue-950:#202f61;--color-emerald-950:#0e392e;--color-orange-950:#552315;--color-red-900:#922928;--color-violet-950:#3a1f77;--color-yellow-950:#4d290e;--color-sky-950:#163d5a;--color-violet-900:#5625a6}:root.dark:not(.theme-glass,.theme-meow,.theme-sweet,.theme-pixel-room) #root span[style*="37, 99, 235"]:not(.rounded-full){color:var(--primary)!important}

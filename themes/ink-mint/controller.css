@@ -1,7 +1,7 @@
 /*
  * MiaoMiaoWuX - Ink Mint
- * Version: v2026.12.17-01
- * Updated: 2026-12-17
+ * Version: v2026.12.18-01
+ * Updated: 2026-12-18
  */
 
 :root {
@@ -250,7 +250,7 @@ html&{scrollbar-width:thin;scrollbar-color:var(--input) var(--background)}
 :root.theme-mono:not(.dark) #root :is(.text-green-600,.text-emerald-600){color:#22703f}
 :root.theme-mono:not(.dark) #root :is(.bg-muted,.bg-muted\/40)>button:is(.bg-background.shadow-sm,.aria-pressed\:shadow-sm[aria-pressed=true]){background:var(--mono-card)}
 :where(:root.theme-mono.dark[data-mono-accent]) .text-primary{color:oklch(from var(--mono-accent) max(l,.66) c h)}
-:root.theme-mono.dark body .bg-destructive.text-white:not(.dark\:bg-destructive\/60,.dark\:bg-destructive\/70){color:var(--destructive-foreground)}
+:root.dark:not(.theme-glass,.theme-meow,.theme-sweet,.theme-pixel-room) body .bg-destructive.text-white:not(.dark\:bg-destructive\/60,.dark\:bg-destructive\/70){color:var(--destructive-foreground)}
 :root.dark:not(.theme-glass,.theme-meow,.theme-sweet,.theme-pixel-room) #root span.max-w-\[42\%\].rounded-full{filter:brightness(1.5)}
 :root:not(.dark,.theme-glass,.theme-meow,.theme-sweet,.theme-pixel-room) #root .recharts-treemap-depth-2 text,:root.dark:not(.theme-glass,.theme-meow,.theme-sweet,.theme-pixel-room) #root .recharts-treemap-depth-2 rect:is([fill-opacity="1"],[fill-opacity^="0.8"],[fill-opacity^="0.7"])+text{fill:#000;stroke:#ffffff47}
 :root.dark:not(.theme-glass,.theme-meow,.theme-sweet,.theme-pixel-room){--color-orange-950:#4a180a;--color-red-950:#4f1210;--color-red-900:#871d1e}

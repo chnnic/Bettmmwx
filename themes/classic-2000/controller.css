@@ -1,7 +1,7 @@
 /*
  * MiaoMiaoWuX - Classic 2000
- * Version: v2026.12.17-01
- * Updated: 2026-12-17
+ * Version: v2026.12.18-01
+ * Updated: 2026-12-18
  */
 
 :root {
@@ -245,7 +245,7 @@ html&,& body,& body *{-webkit-backdrop-filter:none!important;backdrop-filter:non
 :root.theme-mono:not([data-mono-accent]) body :is(.text-primary,.aria-pressed\:text-primary[aria-pressed=true],.accent-action-btn,.accent-svg-icon){color:var(--w2k-accent-text)!important}
 :root.theme-mono:not(.dark) #root :is(.bg-muted,.bg-muted\/40)>button:is(.bg-background.shadow-sm,.aria-pressed\:shadow-sm[aria-pressed=true]){background:var(--mono-card)}
 :where(:root.theme-mono.dark[data-mono-accent]) .text-primary{color:oklch(from var(--mono-accent) max(l,.66) c h)}
-:root.theme-mono.dark body .bg-destructive.text-white:not(.dark\:bg-destructive\/60,.dark\:bg-destructive\/70){color:var(--destructive-foreground)}
+:root.dark:not(.theme-glass,.theme-meow,.theme-sweet,.theme-pixel-room) body .bg-destructive.text-white:not(.dark\:bg-destructive\/60,.dark\:bg-destructive\/70){color:var(--destructive-foreground)}
 :root.dark:not(.theme-glass,.theme-meow,.theme-sweet,.theme-pixel-room) #root span.max-w-\[42\%\].rounded-full{filter:brightness(1.5)}
 :root:not(.dark,.theme-glass,.theme-meow,.theme-sweet,.theme-pixel-room) #root .recharts-treemap-depth-2 text,:root.dark:not(.theme-glass,.theme-meow,.theme-sweet,.theme-pixel-room) #root .recharts-treemap-depth-2 rect:is([fill-opacity="1"],[fill-opacity^="0.8"],[fill-opacity^="0.7"])+text{fill:#000;stroke:#ffffff47}
 :root.dark:not(.theme-glass,.theme-meow,.theme-sweet,.theme-pixel-room){--color-blue-950:#233366;--color-gray-800:#2b3747;--color-red-900:#8f2625;--color-yellow-950:#522e14;--color-sky-950:#1c435f;--color-violet-900:#5a2baa;--color-neutral-500:#898989;--color-slate-500:#788aa5}::-webkit-scrollbar-button:start:increment,::-webkit-scrollbar-button:end:decrement{display:none}::-webkit-scrollbar-button:vertical:decrement{background-image:conic-gradient(from 135deg at 50% 0,var(--w2k-text) 90deg,#0000 0);background-size:8px 4px}::-webkit-scrollbar-button:vertical:increment{background-image:conic-gradient(from -45deg at 50% 100%,var(--w2k-text) 90deg,#0000 0);background-size:8px 4px}::-webkit-scrollbar-button:horizontal:decrement{background-image:conic-gradient(from 45deg at 0 50%,var(--w2k-text) 90deg,#0000 0);background-size:4px 8px}::-webkit-scrollbar-button:horizontal:increment{background-image:conic-gradient(from 225deg at 100% 50%,var(--w2k-text) 90deg,#0000 0);background-size:4px 8px}
