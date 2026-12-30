@@ -6,12 +6,12 @@ MiaoMiaoWuX 的独立主题集合。每个主题单独提供主控 CSS、TG Bot 
 
 | 主题 | 主控 CSS | TG Bot Mini App CSS | 说明 |
 | --- | --- | --- | --- |
-| Lumina 白金 / 黑金 | [controller.css](themes/lumina/controller.css) · v2026.12.22-01 | [tgbot.css](themes/lumina/tgbot.css) · v2026.11.01-02 | [安装与配置](themes/lumina/README.md) |
-| PaperMint 薄荷纸境 | [controller.css](themes/papermint/controller.css) · v2026.12.22-01 | [tgbot.css](themes/papermint/tgbot.css) · v2026.11.01-02 | [安装与配置](themes/papermint/README.md) |
-| Claude Paper 陶纸 | [controller.css](themes/claude-paper/controller.css) · v2026.12.22-01 | [tgbot.css](themes/claude-paper/tgbot.css) · v2026.11.01-02 | [安装与配置](themes/claude-paper/README.md) |
-| Ink Mint 墨薄荷 | [controller.css](themes/ink-mint/controller.css) · v2026.12.22-01 | [tgbot.css](themes/ink-mint/tgbot.css) · v2026.11.01-02 | [安装与配置](themes/ink-mint/README.md) |
-| Classic 2000 | [controller.css](themes/classic-2000/controller.css) · v2026.12.22-01 | 暂无 | [安装与配置](themes/classic-2000/README.md) |
-| Fluent 11 | [controller.css](themes/fluent-11/controller.css) · v2026.12.22-01 | 暂无 | [安装与配置](themes/fluent-11/README.md) |
+| Lumina 白金 / 黑金 | [controller.css](themes/lumina/controller.css) · v2026.12.30-01 | [tgbot.css](themes/lumina/tgbot.css) · v2026.11.01-02 | [安装与配置](themes/lumina/README.md) |
+| PaperMint 薄荷纸境 | [controller.css](themes/papermint/controller.css) · v2026.12.30-01 | [tgbot.css](themes/papermint/tgbot.css) · v2026.11.01-02 | [安装与配置](themes/papermint/README.md) |
+| Claude Paper 陶纸 | [controller.css](themes/claude-paper/controller.css) · v2026.12.30-01 | [tgbot.css](themes/claude-paper/tgbot.css) · v2026.11.01-02 | [安装与配置](themes/claude-paper/README.md) |
+| Ink Mint 墨薄荷 | [controller.css](themes/ink-mint/controller.css) · v2026.12.30-01 | [tgbot.css](themes/ink-mint/tgbot.css) · v2026.11.01-02 | [安装与配置](themes/ink-mint/README.md) |
+| Classic 2000 | [controller.css](themes/classic-2000/controller.css) · v2026.12.30-01 | 暂无 | [安装与配置](themes/classic-2000/README.md) |
+| Fluent 11 | [controller.css](themes/fluent-11/controller.css) · v2026.12.30-01 | 暂无 | [安装与配置](themes/fluent-11/README.md) |
 
 - **Lumina**：暖金强调色，可选壁纸。
 - **PaperMint**：圆角、描边、偏移硬阴影和粉彩辅助色。
@@ -84,7 +84,7 @@ MiaoMiaoWuX 的独立主题集合。每个主题单独提供主控 CSS、TG Bot 
 
 ## 当前版本要点
 
-- 适配主控 0.6.5 起，已核对 0.6.5 正式版（墨薄荷在真实页面上跑过，其余几套比对了前端文件，并在本机逐条量过新增界面的颜色）；0.6.6-beta.3 也已核对（墨薄荷在真实页面上跑过，其余几套比对了前端文件）；0.6.6-beta.11 比对了前端文件，新增的喵星工坊界面风格在真实页面上核对过（见更新日志）；0.6.6-beta.13、0.6.6-beta.16 比对了前端文件，墨薄荷在真实页面上跑过；0.6.7 正式版比对了前端文件，六套都在真实页面上跑过（默认界面风格）。0.5.6 至 0.6.4 的主控不再核对，针对旧页面结构的几处排版修正已删除（v2026.11.22-03、v2026.11.23-02、v2026.12.11-01）。主控“系统设置 → 外观 → 自定义 CSS → 社区主题”可一键拉取本仓库的最新版。
+- 适配主控 0.6.5 起，已核对 0.6.5 正式版（墨薄荷在真实页面上跑过，其余几套比对了前端文件，并在本机逐条量过新增界面的颜色）；0.6.6-beta.3 也已核对（墨薄荷在真实页面上跑过，其余几套比对了前端文件）；0.6.6-beta.11 比对了前端文件，新增的喵星工坊界面风格在真实页面上核对过（见更新日志）；0.6.6-beta.13、0.6.6-beta.16 比对了前端文件，墨薄荷在真实页面上跑过；0.6.7 正式版、0.6.8-beta.3 比对了前端文件，六套都在真实页面上跑过（默认界面风格）。0.5.6 至 0.6.4 的主控不再核对，针对旧页面结构的几处排版修正已删除（v2026.11.22-03、v2026.11.23-02、v2026.12.11-01）。主控“系统设置 → 外观 → 自定义 CSS → 社区主题”（0.6.8-beta.3 起在“外观 → 主题与壁纸”里）可一键拉取本仓库的最新版。
 - **素墨界面风格**（主控 0.6.4-beta.4 新增）：形状保留素墨原生（圆角、细线、布局），配色跟主题；在素墨里自选了“主题色”的，强调色用自选的。
 - **液态玻璃 / Meow / 天真 / 喵星工坊界面风格**：主题的配色、描边、圆角、阴影、字体等视觉设计让开，保留这几种风格的原生外观（天真为主控 0.6.2 新增，喵星工坊为 0.6.6-beta.11 新增；探针页的像素机房场景完全不动）；布局、尺寸、溢出、换行、触控等细节修复仍然生效。Meow 深色改用陶纸深色底色，卡片与输入框加细描边；删除 CSS 中以 `:root.theme-meow.dark` 开头的三行可恢复原生。
 - 关闭全站装饰动画与过渡（保留加载转圈与长 IP 滚动显示），所有界面风格生效，减轻卡顿；删除 CSS 最后一行（以 `*,*:before,*:after{animation:none` 开头）可恢复。
@@ -96,12 +96,12 @@ MiaoMiaoWuX 的独立主题集合。每个主题单独提供主控 CSS、TG Bot 
 
 先备份对应输入框里的旧 CSS，再打开需要的文件，点击 GitHub **Raw**，复制完整内容。
 
-- **主控**：粘贴到「系统设置 → 外观 → 自定义 CSS」并保存、刷新；也可用该页的“从链接更新”填入 Raw 地址后保存。
+- **主控**：粘贴到「系统设置 → 外观 → 自定义 CSS」（主控 0.6.8-beta.3 起在「外观 → 主题与壁纸」里）并保存、刷新；也可用该页的“从链接更新”填入 Raw 地址后保存。
 - **TG Bot Mini App**：粘贴到「系统设置 → TG Bot → Mini App 自定义 CSS」并保存，再重新打开 Telegram 内的 Mini App。保存会随 Bot 重启生效，请选合适时间操作，不要改动 Token、管理员 ID 等其他配置。
 
 每个输入框只用一套主题，不要合并 `controller.css` 与 `tgbot.css`，也不要叠加不同主题。TG Bot 主题只作用于 Mini App 网页，不改变 Telegram 聊天界面。
 
-主控自定义 CSS 上限为 65,536 个 UTF-8 字节（不是字符数）。当前大小：Lumina 63,263、PaperMint 61,927、陶纸 63,050、Ink Mint 58,717、Classic 2000 60,101、Fluent 11 58,984 字节。授权与版本要求见 [官方 CSS 文档](https://miaomiaowux.com/docs/custom-css/)，Mini App 说明见 [官方 TG Bot 文档](https://miaomiaowux.com/docs/tool-mmwx-tgbot/)。
+主控自定义 CSS 上限为 65,536 个 UTF-8 字节（不是字符数）。当前大小：Lumina 63,583、PaperMint 62,440、陶纸 63,406、Ink Mint 59,137、Classic 2000 60,266、Fluent 11 59,344 字节。授权与版本要求见 [官方 CSS 文档](https://miaomiaowux.com/docs/custom-css/)，Mini App 说明见 [官方 TG Bot 文档](https://miaomiaowux.com/docs/tool-mmwx-tgbot/)。
 
 ## 配置
 

@@ -1,7 +1,7 @@
 /*
  * MiaoMiaoWuX - Fluent 11
- * Version: v2026.12.22-01
- * Updated: 2026-12-22
+ * Version: v2026.12.30-01
+ * Updated: 2026-12-30
  */
 
 :root {
@@ -177,6 +177,7 @@ html&,& body,& body *{-webkit-backdrop-filter:none!important;backdrop-filter:non
 &:root body [data-slot=tabs-list]{padding:4px;border:0!important;border-radius:calc(var(--w11-control-radius) + 3px)!important;background:var(--muted)!important;box-shadow:none!important}
 &:root body [data-slot=tabs-trigger]{color:var(--muted-foreground)!important;border:1px solid transparent!important;border-radius:var(--w11-control-radius)!important;background:transparent!important;box-shadow:none!important;font-weight:500!important;transform:none!important}
 &:root body [data-slot=tabs-trigger][data-state=active]{color:var(--foreground)!important;background:var(--w11-pill),var(--w11-control)!important;border-color:var(--input)!important;font-weight:600!important}
+@media(min-width:640px){&:root body [data-slot=tabs-list].sm\:bg-transparent{padding:0;border-bottom:1px solid var(--border)!important;border-radius:0!important;background:none!important;>[data-slot=tabs-trigger]{border-width:0 0 2px!important;border-radius:0!important}>[data-state=active]{background:var(--w11-pill)!important;border-color:#0000!important}}}
 #root [data-slot=tabs]>.sticky:has(>[data-slot=tabs-list]>[id$=-trigger-appearance]){border:0!important;background:transparent!important;box-shadow:none!important}
 &:root body :is(.dashboard-range-control,.dashboard-ranking-toolbar){border:0!important;background:transparent!important;box-shadow:none!important}
 &:root body .premium-pro-badge{color:var(--accent-foreground)!important;border:1px solid var(--border)!important;border-radius:var(--w11-control-radius)!important;background:var(--accent)!important;box-shadow:none!important;text-shadow:none!important}

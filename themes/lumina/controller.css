@@ -1,7 +1,7 @@
 /*
  * MiaoMiaoWuX - Lumina Platinum Gold
- * Version: v2026.12.22-01
- * Updated: 2026-12-22
+ * Version: v2026.12.30-01
+ * Updated: 2026-12-30
  */
 
 :root {
@@ -192,6 +192,7 @@ html&,& body,& body *{-webkit-backdrop-filter:none!important;backdrop-filter:non
 &:root:not(.theme-glass){[data-slot=tabs-trigger][data-state=inactive]{border-color:#0000!important;background:#0000!important;box-shadow:none!important}[data-slot=tabs-trigger][data-state=inactive]:hover{border-color:#0000!important;background:color-mix(in srgb,var(--accent) 28%,#0000)!important}}
 [data-slot=tabs-list]{border-width:0!important}
 #root [data-slot=tabs]>.sticky:has(>[data-slot=tabs-list]>[data-slot=tabs-trigger][id$=-trigger-appearance]){border:0!important;background:#0000!important;box-shadow:none!important}
+@media(min-width:640px){&:root:not(.theme-glass) #root [data-slot=tabs-list].sm\:bg-transparent{padding-inline:10px;>[data-state=active]{color:var(--foreground)!important;border-color:#0000!important;border-radius:0!important;font-weight:600;background:none!important;box-shadow:inset 0 -2px var(--primary)!important}}}
 [data-slot=table-header],& thead{background-color:#0000!important}
 [data-slot=table-row],& tr{border-color:color-mix(in srgb,var(--border) 75%,#0000)}
 [data-slot=table-row]:hover,& tbody tr:hover{background-color:color-mix(in srgb,var(--accent) 54%,#0000)}

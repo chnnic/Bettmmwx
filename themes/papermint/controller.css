@@ -1,7 +1,7 @@
 /*
  * MiaoMiaoWuX - PaperMint
- * Version: v2026.12.22-01
- * Updated: 2026-12-22
+ * Version: v2026.12.30-01
+ * Updated: 2026-12-30
  */
 
 @import url("https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;500;600;700;800&family=Noto+Sans+SC:wght@400;500;600;700;800&display=swap");
@@ -242,6 +242,8 @@ html&.dark{color-scheme:dark}
 [data-slot=tabs-trigger]{border-radius:10px!important;font-weight:800}
 [data-slot=tabs-trigger][data-state=active],& .flex.border>button.flex-1.bg-foreground.text-background{color:#102117!important;background:var(--paper-mint)!important;box-shadow:calc(2px*var(--paper-effect-scale)) calc(2px*var(--paper-effect-scale)) 0 var(--paper-ink)!important}
 &.dark :is(.flex.border>button.flex-1.bg-foreground.text-background,[data-slot=tabs-trigger][data-state=active]){color:var(--primary-foreground)!important;background:var(--primary)!important}
+@media(min-width:640px){[data-slot=tabs-list].sm\:bg-transparent{padding:0;border-width:0 0 calc(2px*var(--paper-effect-scale));border-radius:0!important;background:none!important;>[data-slot=tabs-trigger]{border:0!important;border-radius:10px 10px 0 0!important}>[data-state=active]{box-shadow:none!important}}}
+[data-slot=button].text-orange-600\!{--color-orange-600:#9a3412}&.dark [data-slot=button].text-orange-600\!{--color-orange-400:#fdba74}
 [data-slot=progress]{height:12px;border:calc(2px*var(--paper-effect-scale)) solid var(--paper-ink);border-radius:999px!important;background:var(--muted)!important}
 [data-slot=alert]{border:calc(2px*var(--paper-effect-scale)) solid var(--paper-ink)!important;border-radius:16px!important;box-shadow:var(--paper-shadow-sm)}
 &:root.theme-premium :is([data-slot=tabs-trigger][data-state=active],[data-slot=dropdown-menu-item]:focus,[data-slot=dropdown-menu-item][data-highlighted],[data-slot=select-item]:focus,[data-slot=select-item][data-highlighted],[data-slot=command-item][data-selected=true],[data-slot=checkbox][data-state=checked],[data-slot=switch][data-state=checked],.pixel-button.bg-primary,[data-slot=button][data-active=true],[data-slot=badge].bg-primary,.flex.border>button.flex-1.bg-foreground.text-background){color:var(--paper-premium-accent-fg)!important;background:var(--paper-premium-accent-bg)!important}
@@ -249,6 +251,7 @@ html&.dark{color-scheme:dark}
 &:root.theme-premium::selection,&:root.theme-premium .selection\:bg-primary::selection{color:var(--paper-premium-accent-fg);background-color:var(--paper-premium-selection-bg);text-shadow:none}
 @supports (-moz-appearance:none) or (-webkit-hyphens:none){::selection{color:#102117;background:var(--paper-mint)}&:root.theme-premium ::selection{color:var(--paper-premium-accent-fg);background-color:var(--paper-premium-selection-bg);text-shadow:none}}
 @media(max-width:640px){& body{background-image:radial-gradient(circle at 0 8%,color-mix(in srgb,var(--paper-blue) 38%,transparent)0 44px,transparent 46px),radial-gradient(circle at 100% 92%,color-mix(in srgb,var(--paper-mint) 28%,transparent)0 58px,transparent 60px)}[data-slot=card]{border-width:calc(2px*var(--paper-effect-scale));border-radius:18px;box-shadow:calc(4px*var(--paper-effect-scale)) calc(4px*var(--paper-effect-scale)) 0 var(--paper-ink)}:is([data-slot=button],.pixel-button){min-height:calc(44px - var(--paper-button-height-reduction));border-width:calc(2px*var(--paper-effect-scale))!important;box-shadow:var(--paper-shadow-sm)!important}[data-slot=dialog-content],[data-slot=alert-dialog-content],[data-slot=sheet-content]{border-width:calc(2px*var(--paper-effect-scale))!important;box-shadow:calc(4px*var(--paper-effect-scale)) calc(4px*var(--paper-effect-scale)) 0 var(--paper-ink)!important}}
+& .recharts-legend-item-text{color:var(--foreground)!important}
 &:root #root [data-slot=card-description]:has(>[data-slot=dropdown-menu-trigger]>svg.lucide-settings)>[data-slot=dropdown-menu-trigger]:has(>svg.lucide-settings):has(>svg.lucide-chevron-down)+span:has(>svg.lucide-wifi){border:0!important;border-left:1px solid currentColor!important;border-radius:0!important;background:transparent!important;box-shadow:none!important}
 @media(max-width:1023px){&:root #root main>.fixed:has(.react-flow){>div:first-child{background:var(--background)}>.min-h-0>aside{border-inline:0;border-bottom:1px solid var(--border)}>.min-h-0>.relative{border-bottom:1px solid var(--border)}}}
 &:root body [data-slot=dialog-content]{>.grid.md\:grid-cols-\[minmax\(0\,1fr\)_280px\]>.flex:first-child>.overflow-y-auto{border:2px solid color-mix(in srgb,var(--primary) 70%,var(--border))!important;border-radius:10px!important}>.grid.md\:grid-cols-\[minmax\(0\,1fr\)_280px\]>.flex:has(>div>h3){border:2px solid color-mix(in srgb,var(--muted-foreground) 65%,var(--border))!important;border-radius:10px!important}>.grid.md\:grid-cols-\[minmax\(0\,1fr\)_280px\]>.flex:first-child .border-t-\[3px\]{border:2px solid var(--muted-foreground)!important;border-top-width:3px!important}>.grid.md\:grid-cols-\[minmax\(0\,1fr\)_280px\]>.flex:first-child .border-t-\[3px\].border-t-emerald-500{border-color:#10b981!important}>.grid.md\:grid-cols-\[minmax\(0\,1fr\)_280px\]>.flex:first-child .border-t-\[3px\].border-t-primary{border-color:var(--primary)!important}}
