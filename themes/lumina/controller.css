@@ -1,6 +1,6 @@
 /*
  * MiaoMiaoWuX - Lumina Platinum Gold
- * Version: v2026.12.30-01
+ * Version: v2026.12.30-02
  * Updated: 2026-12-30
  */
 
@@ -134,6 +134,7 @@ tr[data-slot=table-row][class*="bg-primary/15"]{--tw-ring-color:color-mix(in okl
 #root th.w-2\/5{width:34%;&~th.text-right{width:1%;padding-left:12px}}
 #root td.max-w-0.py-2:not(.truncate)~td.text-right{padding-left:12px}
 #root main.container>.grid.gap-6>.space-y-6{min-width:0}.flex.flex-wrap.justify-between.border-dashed>p.flex-1{flex-basis:12rem}
+@media(min-width:80rem){.max-w-\[1376px\]:has(>.overflow-x-auto>.min-w-\[1240px\]){max-width:none;padding-inline:0}}
 :where(:root:not(.theme-glass,.theme-meow,.theme-sweet,.theme-pixel-room,.theme-mono)){
 &:root body #root [role=group].bg-muted.inline-flex:has(>[data-slot=button][aria-pressed]){padding:3px!important;border:0!important;background:var(--card)!important;box-shadow:0 1px 3px #0000001a,0 1px 2px -1px #0000001a!important;>[data-slot=button]{border-color:#0000!important;background:#0000!important;box-shadow:none!important;transform:none!important}>[aria-pressed=true]{color:#171107!important;border-color:#a87c22ad!important;background:var(--lc0)!important;box-shadow:var(--lc1)!important}}
 &:root #root :is(.bg-muted,.bg-muted\/40)>button:is(.bg-background.shadow-sm,.aria-pressed\:shadow-sm[aria-pressed=true]){color:#171107;background:var(--lc0);box-shadow:0 0 0 1px #a87c22ad,var(--lc1)}&:root #root :is(.bg-muted,.bg-muted\/40)>button.bg-background.shadow-sm>.text-muted-foreground{color:inherit;opacity:.72}
